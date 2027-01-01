@@ -36,7 +36,7 @@ ml = [
   "numpy>=1.26,<3",
   "safetensors>=0.4.3,<1",
   "sentencepiece>=0.2,<0.3",
-  "tokenizers>=0.19,<1",
+  "tokenizers>=0.19,<2",
   "torch>=2.3,<3",
   "tqdm>=4.66,<5",
   "transformers>=4.44,<6",
@@ -45,7 +45,7 @@ dev = [
   "mypy>=1.19,<3",
   "pre-commit>=4.3,<5",
   "pytest>=8.4,<10",
-  "ruff>=0.15.22,<0.17",
+  "ruff>=0.15.22,<0.18",
   "types-PyYAML>=6.0.12,<7",
 ]
 
